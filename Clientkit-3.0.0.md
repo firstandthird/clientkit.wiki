@@ -10,6 +10,7 @@
 * `.font-weight-bold` > `.font-bold`
 * `.text-color-error`, `.text-color-body` > `.color-error`, `.color-body`.
 * `.button-alt` > `.button-secondary`
+* `.text-spaced` > `.text-stretched`
 
 ## New features
 
