@@ -26,6 +26,16 @@
 * Color variables define new classes:
   * `text-color-foo` will create CSS class: `color-foo` and will expose `--color-foo` on the `:root`.
   * `background-text-foo` will create CSS rules for color to be defined when child of `bg-foo`.
+* `.floating-label` (example below):
+
+```html
+<form class="form">
+  <div class="floating-label">
+    <label>My label</label>
+    <input type="text">
+  </div>
+</form>
+```
 
 * New variables:
   * `font-label`
