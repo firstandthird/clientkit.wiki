@@ -12,7 +12,7 @@
 * `.button-alt` > `.button-secondary`
 * `.text-spaced` > `.text-stretched`
 
-## New features
+## New features ✅
 
 * New colors by default:
   * `accent1-lighter`
